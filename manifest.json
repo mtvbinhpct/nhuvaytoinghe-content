@@ -19,10 +19,10 @@
     "sha256": "077efcfe87f80355ab77aa2f6c40216e4c468d571944af2cdbced997cd8ccb1c"
   },
   "core": {
-    "version": 26,
-    "url": "https://github.com/mtvbinhpct/nhuvaytoinghe-content/releases/download/content-pack-v26/otk-core-v26.db.gz",
-    "bytes": 65252769,
-    "sha256": "0b67e67cbff785fd087721616f2d10358a40dec80510d1c8510282838ada4146",
+    "version": 27,
+    "url": "https://github.com/mtvbinhpct/nhuvaytoinghe-content/releases/download/content-pack-v27/otk-core-v27.db.gz",
+    "bytes": 65223884,
+    "sha256": "3579309f9cccaefce7501c7745e5c82feafea6956d86f5eadecd8d332c4ff3bc",
     "min_app": "1.0.0"
   },
   "commentary": {
